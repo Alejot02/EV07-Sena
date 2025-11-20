@@ -1,0 +1,13 @@
+{
+  "name": "system-analitics",
+  "version": "1.0.0",
+  "description": "Proyecto integrador que combina registro, CLI y monitor del sistema.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Jhon Toro",
+  "license": "MIT",
+  "dependencies": {}
+}
